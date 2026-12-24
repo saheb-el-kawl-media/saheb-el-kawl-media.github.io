@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>النملة والصرصار</title>
+<meta name="description" content="حكاية النملة والصرصار: كتاب مصوّر مسموع للأطفال، تتقلب صفحاته مع القراءة. من صاحب القول.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="النملة والصرصار — حكاية مسموعة ومصوّرة">
+<meta property="og:description" content="استمعوا إلى الحكاية وقلّبوا الصفحات مع أطفالكم. من يجتهد يفز، ومن يضيع وقته يخسر.">
+<meta property="og:image" content="https://saheb-el-kawl-media.github.io/audiobook/namla-wa-sarsar/thumb.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:url" content="https://saheb-el-kawl-media.github.io/audiobook/namla-wa-sarsar/">
+<meta property="og:locale" content="ar_AR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://saheb-el-kawl-media.github.io/audiobook/namla-wa-sarsar/thumb.jpg">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lalezar&family=Tajawal:wght@400;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f4e6c4,#14202b);--ink:light-dark(#2b1d10,#f3e7cc);--wheat:#e2b24a;--leaf:#4f7a2e;--ant:#a8441f;--card:light-dark(#fffaf0,#1d2c39)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Tajawal,system-ui,sans-serif;overflow-x:clip}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,input:focus-visible{outline:3px solid var(--wheat);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{background:var(--leaf);color:#fff8e6;padding:14px 16px;text-align:center}
+h1{font:400 clamp(32px,6vw,50px)/1.05 Lalezar,Tajawal,sans-serif;margin:0}
+header p{margin:4px 0 0;opacity:.9}
+main{max-width:1240px;margin:0 auto;padding:16px}
+.book{position:relative;background:var(--card);border-radius:14px;padding:8px;box-shadow:0 10px 30px #0003}
+.stage{position:relative;aspect-ratio:16/9;overflow:hidden;border-radius:8px;background:#000}
+.stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;opacity:0;transform:perspective(1400px) rotateY(-14deg) scale(.97);transition:opacity .6s,transform .6s}
+.stage img.on{opacity:1;transform:none}
+.start{position:absolute;inset:0;display:grid;place-items:center;background:#0007;border:0;color:#fff;font:400 clamp(26px,5vw,42px) Lalezar,sans-serif}
+.start span{background:var(--ant);padding:12px 34px;border-radius:999px}
+.start[hidden]{display:none}
+.bar{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:12px}
+.bar button{min-height:44px;min-width:44px;border:0;border-radius:10px;background:var(--wheat);color:#2b1d10;font-weight:700;padding:0 16px}
+.bar #play{background:var(--ant);color:#fff}
+.bar input{flex:1 1 200px;accent-color:var(--ant)}
+.time{font-variant-numeric:tabular-nums;font-size:15px}
+.dots{display:flex;gap:8px;justify-content:center;margin-top:12px}
+.dots button{width:44px;height:44px;border-radius:50%;border:2px solid var(--wheat);background:transparent;font-weight:700}
+.dots button.on{background:var(--wheat);color:#2b1d10}
+.moral{margin-top:16px;background:var(--ant);color:#fff;border-radius:14px;padding:16px;text-align:center;font-size:clamp(18px,3vw,24px);font-weight:700}
+footer{text-align:center;font-size:14px;opacity:.75;padding:20px}
+</style>
+<header><h1>النملة والصرصار</h1><p>حكاية مسموعة ومصوّرة • صاحب القول</p></header>
+<main>
+<div class="book">
+ <div class="stage" id="stage">
+  <img src="p1.jpg" alt="الصفحة 1" class="on"><img src="p2.jpg" alt="الصفحة 2"><img src="p3.jpg" alt="الصفحة 3"><img src="p4.jpg" alt="الصفحة 4"><img src="p5.jpg" alt="الصفحة 5">
+  <button class="start" id="start" aria-label="ابدأ الحكاية"><span>▶ ابدأ الحكاية</span></button>
+ </div>
+ <div class="bar">
+  <button id="prev" aria-label="الصفحة السابقة">→</button>
+  <button id="play" aria-label="تشغيل">▶</button>
+  <button id="next" aria-label="الصفحة التالية">←</button>
+  <input id="seek" type="range" min="0" max="335" step="0.1" value="0" aria-label="موضع القراءة" dir="ltr">
+  <span class="time" id="time" dir="ltr">0:00 / 5:35</span>
+  <button id="full" aria-label="ملء الشاشة">⛶</button>
+ </div>
+ <div class="dots" id="dots"></div>
+</div>
+<div class="moral">من يجتهد يفز، ومن يضيع وقته يخسر</div>
+</main>
+<footer>صاحب القول — قصص وحكم للأطفال</footer>
+<audio id="aud" src="narration.mp3" preload="auto"></audio>
+<script>
+{
+const cuts=[0,61.11,119.34,180.68,257.54];
+const $=i=>document.getElementById(i),a=$('aud'),imgs=[...document.querySelectorAll('.stage img')];
+let cur=0;
+$('dots').innerHTML=cuts.map((_,i)=>`<button data-p="${i}" aria-label="الصفحة ${i+1}">${i+1}</button>`).join('');
+const dots=[...document.querySelectorAll('#dots button')];
+const fmt=s=>{s=Math.max(0,s|0);return (s/60|0)+':'+String(s%60).padStart(2,'0')};
+const show=p=>{if(p===cur)return;cur=p;imgs.forEach((m,i)=>m.classList.toggle('on',i===p));dots.forEach((d,i)=>d.classList.toggle('on',i===p))};
+const pageAt=t=>{let p=0;cuts.forEach((c,i)=>{if(t>=c-0.05)p=i});return p};
+const play=()=>{a.play().catch(()=>{});$('start').hidden=true};
+const go=p=>{p=Math.max(0,Math.min(cuts.length-1,p));a.currentTime=cuts[p]+0.01;show(p);play()};
+dots[0].classList.add('on');
+$('start').onclick=play;
+$('play').onclick=()=>a.paused?play():a.pause();
+$('prev').onclick=()=>go(cur-1);
+$('next').onclick=()=>go(cur+1);
+dots.forEach(d=>d.onclick=()=>go(+d.dataset.p));
+$('seek').oninput=e=>{a.currentTime=+e.target.value;show(pageAt(a.currentTime))};
+$('full').onclick=()=>{const s=$('stage');(document.fullscreenElement?document.exitFullscreen():s.requestFullscreen?.())?.catch?.(()=>{})};
+a.addEventListener('play',()=>{$('play').textContent='❚❚';$('play').ariaLabel='إيقاف مؤقت'});
+a.addEventListener('pause',()=>{$('play').textContent='▶';$('play').ariaLabel='تشغيل'});
+a.addEventListener('timeupdate',()=>{const t=a.currentTime;$('seek').value=t;$('time').textContent=fmt(t)+' / '+fmt(a.duration||335);show(pageAt(t))});
+addEventListener('keydown',e=>{if(e.key==='ArrowLeft')go(cur+1);else if(e.key==='ArrowRight')go(cur-1);else if(e.key===' '&&e.target===document.body){e.preventDefault();$('play').click()}});
+}
+</script>
+</body>
+</html>
